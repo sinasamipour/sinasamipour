@@ -6,6 +6,7 @@ I build fast, polished, animated websites — and teach others how to do the sam
 
 [![Website](https://img.shields.io/badge/FrontBaz-frontbaz.com-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://frontbaz.com)
 [![YouTube](https://img.shields.io/badge/YouTube-@sina__samiipour-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@sina_samiipour)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-sina--samipour-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sina-samipour/)
 
 </div>
 
@@ -42,6 +43,7 @@ I build fast, polished, animated websites — and teach others how to do the sam
 
 - 🌐 Website: [frontbaz.com](https://frontbaz.com)
 - ▶️ YouTube: [@sina_samiipour](https://www.youtube.com/@sina_samiipour) — web design, front-end, and AI workflow tutorials in Persian
+- 💼 LinkedIn: [Sina Samipour](https://www.linkedin.com/in/sina-samipour/)
 
 ---
 

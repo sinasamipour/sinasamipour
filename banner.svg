@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="800" viewBox="0 0 2400 800">
+  <rect width="2400" height="800" fill="#000000"/>
+  <text x="1200" y="380" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="190" font-weight="800" letter-spacing="-2">
+    <tspan fill="#F7F4EE">Sina </tspan><tspan fill="#FFC400">Samipour</tspan>
+  </text>
+  <rect x="565" y="460" width="1270" height="92" rx="46" fill="#FFC400"/>
+  <text x="1200" y="522" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#000000">Creative Web Designer &amp; Front-End Developer</text>
+</svg>
